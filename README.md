@@ -9,12 +9,18 @@ This assessment is designed to evaluate:
 - Ability to **integrate frontend with backend**.
 - UI implementation using the provided theme.
 - Handling a simple **fake order & payment flow**.
+- Correct usage of **MySQL database** with migrations & seeders.
 
 ---
 
 ## 🔧 Requirements
 
-### 1. Backend (Laravel)
+### 1. Backend (Laravel + MySQL)
+- **Database**
+  - Use **MySQL** as the database engine.
+  - Create migrations for all required tables.
+  - Use seeders/factories to insert demo data (e.g., sample products).
+
 - **Products**
   - Create a `Product` model with fields: `id`, `name`, `description`, `price`, `image`.
   - Implement **Repository pattern**:
@@ -62,11 +68,12 @@ This assessment is designed to evaluate:
 - [ ] Cart management (increase/decrease/remove items)  
 - [ ] Checkout (create order + fake payment)  
 - [ ] Integration of **theme HTML** into Blade/Vue/Angular layout  
+- [ ] Use of **MySQL database** for persistence  
 
 ---
 
 ## 📂 Deliverables
-- Laravel project source code (with migrations + seeders).
+- Laravel project source code (with **MySQL migrations + seeders**).
 - Frontend integrated with provided theme.
 - README with instructions to run the project.
 - API documentation (simple list of endpoints).
@@ -77,8 +84,10 @@ This assessment is designed to evaluate:
 ## ✅ Evaluation Criteria
 - Code quality & organization (Repository, Service, Interface, Abstract class usage).
 - Proper separation of concerns (no direct DB queries in controllers).
+- MySQL database usage with correct migrations & seeders.
 - Frontend integration (theme usage, clean UI, API calls).
 - Search, add to cart, and order flow correctness.
 - Git usage (commit history shows logical steps).
 
 ---
+
