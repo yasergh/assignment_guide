@@ -20,6 +20,7 @@ This assessment is designed to evaluate:
   - Use **MySQL** as the database engine.
   - Create migrations for all required tables.
   - Use seeders/factories to insert demo data (e.g., sample products).
+  - Modules and relationships required (Country, Warehouse, product, inventory, InventoryTransaction, Order, OrderItems)
 
 - **Products**
   - Create a `Product` model with fields: `id`, `name`, `description`, `price`, `image`.
@@ -37,6 +38,15 @@ This assessment is designed to evaluate:
   - Define `Order` model: `id`, `user_id`, `total_price`, `status`.
   - Define `OrderItem` model: `order_id`, `product_id`, `quantity`, `price`.
   - Save orders on checkout.
+    
+- **CRUD Operations:**
+  - Countries: Create, List, Update, Delete.
+  - Warehouses: Create, List, Update, Delete. (Must be linked to a country)
+  - Products: Create, List, Update, Delete.
+  - Suppliers: Create, List, Update, Delete.
+  - Inventory Transactions:
+    - Record IN and OUT transactions per warehouse.
+    - Prevent transactions if the stock level is insufficient in the specified warehouse.
 
 - **Abstract Class / Interface**
   - Create an **abstract class `PaymentGateway`** with method `processPayment($order)`.
